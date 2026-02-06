@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login - Task Manager</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <!-- Image Side -->
+    <div class="auth-image-side">
+      <div class="auth-image-content">
+        <div class="auth-image-icon">📋</div>
+        <h2>Task Manager</h2>
+        <p class="auth-quote">"The secret of getting ahead is getting started." — Mark Twain</p>
+        <div class="auth-features">
+          <div class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Organize your tasks efficiently</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Track progress in real-time</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Stay focused and productive</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">✓</span>
+            <span>Achieve your goals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="auth-form-side">
+      <div class="auth-form-container">
+        <div class="auth-form-header">
+          <h1>Welcome Back</h1>
+          <p>Sign in to continue to your dashboard</p>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required placeholder="Enter your email">
+            <div class="input-icon">📧</div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" required placeholder="Enter your password">
+            <div class="input-icon">🔒</div>
+          </div>
+
+          <button type="submit" class="auth-submit-btn">Sign In</button>
+        </form>
+
+        <div class="auth-divider">
+          <span>Don't have an account?</span>
+        </div>
+
+        <a href="register.html" class="auth-link-btn">Create New Account</a>
+
+        <div id="msg" class="msg"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <footer class="footer">© 2026 MJ Creations — All rights reserved</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard - Task Manager</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <h2>📋 Task Manager</h2>
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <span id="user-display" style="font-weight: 600; font-size: 16px; opacity: 0.95;"></span>
+      <button id="logout" class="logout-btn">🚪 Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Add/Edit Task Form Section -->
+    <section class="task-form">
+      <h3>✨ Add / Edit Task</h3>
+      <form id="task-form">
+        <input type="hidden" id="task-id">
+
+        <div class="form-group">
+          <label for="title">📌 Task Title</label>
+          <input type="text" id="title" required placeholder="What needs to be done?">
+        </div>
+
+        <div class="form-group">
+          <label for="description">📝 Description</label>
+          <textarea id="description" rows="4" placeholder="Add task details and notes..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="status">🎯 Status</label>
+          <select id="status">
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-top: 25px;">
+          <button type="submit" class="auth-submit-btn" style="flex: 1; margin-top: 0;">💾 Save Task</button>
+          <button type="button" id="clear" style="flex: 1; background: #999; color: white; border: none; padding: 14px 20px; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s; margin-top: 0;">🔄 Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Tasks List Section -->
+    <section class="task-list">
+      <h3>📝 Your Tasks</h3>
+      
+      <div class="filters">
+        <input id="search" type="text" placeholder="🔍 Search tasks...">
+        <select id="filter-status">
+          <option value="">📊 All Status</option>
+          <option>Pending</option>
+          <option>In Progress</option>
+          <option>Completed</option>
+        </select>
+        <button id="apply-filters">🔎 Search</button>
+      </div>
+
+      <ul id="tasks"></ul>
+    </section>
+  </main>
+
+  <div id="msg" class="msg" style="position: fixed; top: 20px; right: 20px; max-width: 400px; min-width: 250px; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></div>
+
+  <script src="js/dashboard.js"></script>
+  <footer class="footer">© 2026 MJ Creations — All rights reserved</footer>
+</body>
+</html>
